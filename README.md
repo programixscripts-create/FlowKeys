@@ -21,7 +21,7 @@ It lets you create and run macros — sequences of mouse clicks, keystrokes, fil
 
 **Option 1: Run via Python**
 ```bash
-git clone https://github.com/programixscripts/FlowKeys.git
+git clone https://github.com/MythicalBeam/FlowKeys.git
 cd FlowKeys
 pip install -r requirements.txt
 python flowkeys.py
